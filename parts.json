@@ -1,0 +1,22 @@
+{
+  "path": "output/星空湖/data/milkyway_2020_8k.exr",
+  "size": 137307727,
+  "sha256": "361d1961647af073b3b3e4aea4fca85f15b3c9d915e0c8c4befb02520dadd10a",
+  "parts": [
+    {
+      "path": "output/星空湖/data/milkyway_2020_8k.exr.part001",
+      "sha256": "44384085274f26048f720ddeeae1c090555cbde5e45f1e835484a0fca3c5c015",
+      "size": 50331648
+    },
+    {
+      "path": "output/星空湖/data/milkyway_2020_8k.exr.part002",
+      "sha256": "1d7b2fb2ba73effbbad1abab7ba58530c2e4701c740f636a8dad491b02d37ff3",
+      "size": 50331648
+    },
+    {
+      "path": "output/星空湖/data/milkyway_2020_8k.exr.part003",
+      "sha256": "3ada6a29318cfdf4c4a15ce54931356676946571cd75acd8b74b1c8b2047cf35",
+      "size": 36644431
+    }
+  ]
+}

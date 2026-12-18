@@ -1,0 +1,14 @@
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#04060c}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#hint{position:fixed;left:16px;bottom:14px;font:11px/1.4 "PingFang SC",system-ui,sans-serif;letter-spacing:1px;color:#ffffff55;pointer-events:none}
+body.clean #hint{display:none}
+#cursor{display:none;position:fixed;left:0;top:0;pointer-events:none;z-index:5;will-change:transform}
+body.cursor #cursor{display:block}
+#cursor svg{position:absolute;left:-2px;top:-2px;filter:drop-shadow(0 1px 2px #0008);transition:transform .12s}
+#cursor i{position:absolute;left:-14px;top:-14px;width:28px;height:28px;border-radius:50%;background:#ffffff26;border:1px solid #ffffff55;opacity:0;transform:scale(.5);transition:opacity .15s,transform .15s}
+#cursor.down i{opacity:1;transform:scale(1)}
+#cursor.down svg{transform:scale(.9)}
+body.cursor #hint{display:block;font-size:13px;left:22px;bottom:18px;color:#ffffff66}
+#endcard{display:none;position:fixed;inset:0;z-index:10;background:#000;opacity:0;pointer-events:none;align-items:center;justify-content:center}
+body.cursor #endcard{display:flex}
+#endcard p{margin:0;opacity:0;font:300 3.1vh/1 "PingFang SC",system-ui,sans-serif;letter-spacing:.22em;padding-left:.22em;color:#e9e9ee}
